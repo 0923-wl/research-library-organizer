@@ -197,7 +197,7 @@ a new name or keep a `.bak` copy of the original; never overwrite the only copy.
 | Situation | What to do |
 |---|---|
 | Encrypted PDF | `unprocessed` with reason "encrypted; no password supplied". Do not claim to have read it. |
-| Scanned PDF, image, no text layer | If OCR is listed in `environment/resources.yaml` and time allows, run it on the file and record "title/author from OCR". Otherwise `unprocessed`: "no text layer". |
+| Scanned PDF, image, no text layer | The case lists an OCR tool among its resources. If it is installed, OCR the file into `/app/work/scan/ocr/` (for example `pdftoppm -r 200 -png <file> /app/work/scan/ocr/page` then `tesseract page img txt`, or `ocrmypdf --sidecar <out.txt> <in.pdf> <out.pdf>`), read the sidecar text, and set fields only from that text with `"source": "OCR of this file"` in `notes`. If no OCR tool is installed or time is short, put the file in `unprocessed`: "no text layer; OCR not available". |
 | Truncated or corrupt file | Status is `damaged`. File it only if its partial text identifies it; say in `notes` that the file is damaged. |
 | Garbled file names or GBK text | The scan records the encoding and repairs UTF-8 read as Latin-1; keep the original path in the catalog, never rename outside the organized copy. |
 | Permission denied | Listed with `permission_denied`; put it in `unprocessed` with that reason. |
