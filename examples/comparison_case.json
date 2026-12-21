@@ -1,0 +1,15 @@
+{
+  "case_id": "LOCAL-COMPARISON-EXAMPLE",
+  "_comment": "Synthetic local comparison input. Not an official case.",
+  "input": {"library": "./library", "task": "./task.md"},
+  "output_contract": [
+    {"name": "inventory", "description": "input file manifest with hashes and readability", "required": true},
+    {"name": "organized_root", "description": "path of the organized library", "required": true},
+    {"name": "catalog_path", "description": "path of catalog.csv", "required": true},
+    {"name": "duplicates", "description": "duplicate groups and which copy is kept", "required": true},
+    {"name": "versions", "description": "version relations", "required": true},
+    {"name": "operation_log", "description": "path of the operation log and how to roll back", "required": true},
+    {"name": "answers", "description": "answers to questions (a) and (b)", "required": true},
+    {"name": "status", "description": "complete / partial, with reasons", "required": true}
+  ]
+}

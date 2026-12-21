@@ -1,0 +1,87 @@
+{
+  "_comment": "EXAMPLE decisions for the library built by make_example_library.py. Synthetic data. Each bibliographic value was read from the file's own text (scan output); values that the files do not contain are left null instead of being guessed.",
+  "root": "",
+  "items": [
+    {
+      "path": "downloads/Rivera2021_final.pdf",
+      "type": "journal-article",
+      "title": "Deep learning for protein structure prediction: assessment on 120 novel folds",
+      "authors": ["Anna L. Rivera", "Mei Chen", "Tomasz Kowalski"],
+      "year": 2021,
+      "venue": "Journal of Computational Biology",
+      "doi": "10.5555/jcb.2021.01234",
+      "version": "published",
+      "tags": ["protein structure", "deep learning", "benchmark"],
+      "topic": "protein-structure-prediction",
+      "notes": "journal version; cite this one (README.txt line 2)"
+    },
+    {
+      "path": "downloads/2103.04567v2.pdf",
+      "type": "preprint",
+      "title": "Deep learning for protein structure prediction: assessment on 120 novel folds",
+      "authors": ["Anna L. Rivera", "Mei Chen", "Tomasz Kowalski"],
+      "year": null,
+      "venue": "arXiv",
+      "doi": null,
+      "version": "preprint",
+      "tags": ["protein structure", {"value": "benchmark", "evidence": "benchmark"}],
+      "topic": "protein-structure-prediction",
+      "notes": "arXiv:2103.04567v2; the file prints no publication year, so year is left empty"
+    },
+    {
+      "path": "downloads/PhD_thesis.pdf",
+      "type": "thesis",
+      "title": "Mapping wetland change with multi-temporal satellite imagery, 1990-2020",
+      "authors": [],
+      "year": 2019,
+      "venue": null,
+      "doi": null,
+      "tags": ["wetland", "satellite imagery"],
+      "topic": "wetland-mapping",
+      "notes": "author is not stated in the extracted text (only the supervisor); authors left empty"
+    },
+    {
+      "path": "downloads/fold_metrics.csv",
+      "type": "dataset",
+      "title": null,
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "doi": null,
+      "tags": [{"value": "protein structure", "evidence": "fold"}],
+      "topic": "protein-structure-prediction",
+      "notes": "table of model/fold/RMSE values; described as a benchmark table in README.txt"
+    },
+    {
+      "path": "downloads/refs.bib",
+      "type": "note",
+      "title": null,
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "doi": null,
+      "tags": [],
+      "topic": "protein-structure-prediction",
+      "action": "keep",
+      "notes": "BibTeX export with one entry (rivera2021deep); kept as a reference file"
+    },
+    {
+      "path": "README.txt",
+      "type": "admin",
+      "title": "Library note (administrative, 2024-03-02)",
+      "authors": [],
+      "year": 2024,
+      "venue": null,
+      "doi": null,
+      "tags": [],
+      "topic": "admin",
+      "action": "keep",
+      "notes": "administrative version note supplied with the library"
+    }
+  ],
+  "unprocessed": [
+    {"path": "downloads/scan_0001.pdf", "reason": "no text layer (scanned); cannot establish title or authors without OCR; kept in place"},
+    {"path": "downloads/corrupted.pdf", "reason": "truncated PDF; partial text matches Rivera2021_final.pdf but the file is damaged; not filed"},
+    {"path": "downloads/wetland_notes.txt", "reason": "draft note with no stated author or title; left in place"}
+  ]
+}
