@@ -1,0 +1,48 @@
+{
+  "format": "paper-to-academic-slides-selftest-v1",
+  "date": "2026-12-22",
+  "synthetic_only": true,
+  "official_case": false,
+  "passed": true,
+  "environment": {
+    "os": "Windows 11",
+    "python": "3.12.14",
+    "poppler_pdftotext": "26.02.0",
+    "poppler_pdftoppm": "26.02.0",
+    "deck_renderer": "not available in the passing run"
+  },
+  "template": {
+    "kind": "public reference PPTX, used only as a local test input and not redistributed",
+    "sha256": "78eb4fe6ab691f6aeee62aa7fba538127baa190adb5b9a48821c3efe2fe9b4a7"
+  },
+  "checks": [
+    {"name": "generate_synthetic_fixture", "exit_code": 0, "passed": true},
+    {"name": "source_scan", "exit_code": 0, "passed": true},
+    {"name": "source_check_positive", "exit_code": 0, "passed": true},
+    {"name": "source_check_quote_mismatch_negative", "exit_code": 1, "passed": true, "expected_failure_code": "quote_mismatch"},
+    {"name": "result_contract_partial", "exit_code": 0, "passed": true},
+    {"name": "deck_inspect_real_template", "exit_code": 0, "passed": true},
+    {"name": "deck_build_new", "exit_code": 0, "passed": true, "slides": 4, "evidence_map_created": true},
+    {"name": "deck_verify_structure", "exit_code": 0, "passed": true, "notes_present": true, "relationship_targets_complete": true}
+  ],
+  "additional_adapt_test": {
+    "passed": true,
+    "build_exit_code": 0,
+    "original_slide_count": 9,
+    "output_slide_count": 9,
+    "edited_existing_slide": 2,
+    "notes_master_available": true,
+    "output_sha256": "155ddd6f4f5edd4e0d4f266e12a8f0c206f50110b49bc6f4c8e78771bc1621fa"
+  },
+  "visual_source_crop_check": {
+    "passed": true,
+    "scope": "The synthetic Figure 1 crop was opened and the complete axes, bars, labels, caption and explanatory line were visible."
+  },
+  "render_gap": {
+    "deck_pdf_and_png_validated": false,
+    "reason": "LibreOffice was unavailable and local PowerPoint COM rendering attempts failed. No deck preview or visual pass is claimed.",
+    "impact": "The passing selftest covers fixture, source evidence, negative validation, result contract, PPTX assembly and structural checks, not final rendered visual quality."
+  },
+  "reproduce": "python tests/selftest.py --template <real-template.pptx> --work <writable-test-dir>; append --render only when a real renderer is available",
+  "note": "Synthetic local verification only; not an official challenge score."
+}

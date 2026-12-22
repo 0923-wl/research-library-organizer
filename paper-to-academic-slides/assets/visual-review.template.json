@@ -1,0 +1,43 @@
+{
+  "schema_version": "visual-review-v1",
+  "synthetic_example": false,
+  "deck": {
+    "path": "",
+    "sha256": ""
+  },
+  "template": {
+    "path": "",
+    "sha256": "",
+    "mode": "new"
+  },
+  "render": {
+    "report_path": "",
+    "report_sha256": "",
+    "renderer": "",
+    "renderer_version": "",
+    "pdf_path": "",
+    "pdf_sha256": "",
+    "png_count": 0,
+    "fonts": [],
+    "font_substitution_warnings": []
+  },
+  "slides": [
+    {
+      "index": 1,
+      "png": "",
+      "checked": false,
+      "issues": [],
+      "figure_identity_confirmed": null
+    }
+  ],
+  "change_log": [],
+  "self_check": {
+    "all_final_pngs_opened": false,
+    "slide_pdf_png_counts_match": false,
+    "no_blocking_visual_issues": false,
+    "all_figure_identities_checked": false,
+    "hashes_match_final_artifacts": false
+  },
+  "overall_passed": false,
+  "reviewer_note": "Reusable unreviewed template. Copy, expand slides to match the final deck, and replace values only from actual artifacts and visual inspection."
+}
